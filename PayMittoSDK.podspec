@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name             = 'PayMittoSDK'
-  s.version          = '11.0.5'
+  s.version          = '12.0.0'
   s.summary          = 'Cross-border payouts, remittances & disbursements made easy'
   
   s.description      = <<-DESC

@@ -1,7 +1,7 @@
 // swift-tools-version: 5.9
 import PackageDescription
 
-let version = "11.0.5"
+let version = "12.0.0"
 let baseURL = "https://github.com/PayMitto/paymitto-ios/releases/download/\(version)"
 
 let package = Package(
@@ -19,7 +19,7 @@ let package = Package(
         .binaryTarget(
             name: "PayMittoSDK",
             url: "\(baseURL)/PayMittoSDK.xcframework.zip",
-            checksum: "e885cfeed5d8ff6654ae9845afa1ee621e370e2c5bb75024e6544976e11d03b1"
+            checksum: "d00f741493c5ef6a1dd323fedeb31713fc661ae287d35bed89c123380acee538"
         ),
         .binaryTarget(
             name: "VisaSensoryBranding",
